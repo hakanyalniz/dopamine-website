@@ -1,0 +1,116 @@
+<div>
+  <div class="text-center mb-12">
+    <h2 class="text-3xl font-bold text-gray-800">Interactive Day Planner</h2>
+    <p class="mt-2 max-w-3xl mx-auto text-gray-600">
+      Experience the difference yourself. Drag and drop the activities below
+      into the two different daily schedules. Notice how the order of high and
+      low dopamine tasks dramatically affects your estimated productivity score.
+    </p>
+  </div>
+  <div class="bg-white p-6 rounded-xl shadow-lg">
+    <div class="mb-8 p-4 bg-amber-50 rounded-lg">
+      <h3 class="font-bold text-lg mb-2 text-center text-amber-800">
+        Available Activities
+      </h3>
+      <div id="activities-pool" class="flex flex-wrap justify-center gap-2">
+        <div
+          class="activity bg-blue-100 text-blue-800 p-2 rounded-md shadow-sm"
+          draggable="true"
+          data-type="low"
+          data-name="Study"
+        >
+          📚 Study
+        </div>
+        <div
+          class="activity bg-blue-100 text-blue-800 p-2 rounded-md shadow-sm"
+          draggable="true"
+          data-type="low"
+          data-name="Deep Work"
+        >
+          💻 Deep Work
+        </div>
+        <div
+          class="activity bg-red-100 text-red-800 p-2 rounded-md shadow-sm"
+          draggable="true"
+          data-type="high"
+          data-name="Social Media"
+        >
+          📱 Social Media
+        </div>
+        <div
+          class="activity bg-red-100 text-red-800 p-2 rounded-md shadow-sm"
+          draggable="true"
+          data-type="high"
+          data-name="Watch Videos"
+        >
+          ▶️ Watch Videos
+        </div>
+        <div
+          class="activity bg-blue-100 text-blue-800 p-2 rounded-md shadow-sm"
+          draggable="true"
+          data-type="low"
+          data-name="Exercise"
+        >
+          🏃 Exercise
+        </div>
+        <div
+          class="activity bg-green-100 text-green-800 p-2 rounded-md shadow-sm"
+          draggable="true"
+          data-type="reset"
+          data-name="Meditate"
+        >
+          🧘 Meditate
+        </div>
+        <div
+          class="activity bg-red-100 text-red-800 p-2 rounded-md shadow-sm"
+          draggable="true"
+          data-type="high"
+          data-name="Snacks"
+        >
+          🍩 Snacks
+        </div>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8">
+      <div>
+        <div class="flex justify-between items-baseline mb-2">
+          <h3 class="text-xl font-bold text-gray-700">The Interrupted Day</h3>
+          <p class="text-lg font-bold">
+            Productivity:
+            <span id="score1" class="text-red-600">100</span>
+          </p>
+        </div>
+        <div
+          id="timeline1"
+          class="drop-zone p-4 rounded-lg bg-gray-50 flex flex-col gap-2"
+        ></div>
+        <button
+          id="reset1"
+          class="mt-4 w-full bg-gray-200 text-gray-800 py-2 rounded-lg hover:bg-gray-300"
+        >
+          Reset
+        </button>
+      </div>
+      <div>
+        <div class="flex justify-between items-baseline mb-2">
+          <h3 class="text-xl font-bold text-gray-700">The Focused Day</h3>
+          <p class="text-lg font-bold">
+            Productivity:
+            <span id="score2" class="text-green-600">100</span>
+          </p>
+        </div>
+        <div
+          id="timeline2"
+          class="drop-zone p-4 rounded-lg bg-gray-50 flex flex-col gap-2"
+        ></div>
+        <button
+          id="reset2"
+          class="mt-4 w-full bg-gray-200 text-gray-800 py-2 rounded-lg hover:bg-gray-300"
+        >
+          Reset
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,41 @@
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #fdfbf8;
+  color: #4a4a4a;
+}
+.chart-container {
+  position: relative;
+  width: 100%;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  height: 300px;
+  max-height: 40vh;
+}
+@media (min-width: 768px) {
+  .chart-container {
+    height: 400px;
+  }
+}
+.nav-link {
+  transition: color 0.3s;
+}
+.nav-link.active,
+.nav-link:hover {
+  color: #d97706;
+}
+.activity {
+  cursor: grab;
+  user-select: none;
+}
+.activity:active {
+  cursor: grabbing;
+}
+.drop-zone {
+  border: 2px dashed #d1d5db;
+  min-height: 100px;
+  transition: background-color 0.3s;
+}
+.drop-zone.drag-over {
+  background-color: #fef3c7;
+}
