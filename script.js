@@ -15,6 +15,10 @@ async function fetchExternalHTML() {
   const htmlPlan = await resPlan.text();
   document.getElementById("planner").innerHTML = htmlPlan;
 
+  const resWork = await fetch("./pages//work-cited.html");
+  const htmlWork = await resWork.text();
+  document.getElementById("work-cited").innerHTML = htmlWork;
+
   init();
 }
 
@@ -212,6 +216,28 @@ function init() {
       }
     });
   });
+
+  //   Clicking will show the hidden work cited links and text, by default it is closed
+  document.getElementById("work-show").addEventListener("click", () => {
+    workCited.style.display = "block";
+    const workSectionHeight = workCited.scrollHeight + "px";
+
+    // transitions are added or removed because of style choices
+    if (workCited.style.overflow === "hidden") {
+      workCited.style.transition = "none"; // disable transition
+
+      workCited.style.height = workSectionHeight;
+      workCited.style.overflow = "visible";
+    } else {
+      workCited.style.transition = "height 0.3s ease"; // enable transition
+
+      workCited.style.height = "0px";
+      workCited.style.overflow = "hidden";
+    }
+  });
+  const workCited = document.getElementById("work-cited");
+  workCited.style.height = "0px";
+  workCited.style.overflow = "hidden";
 }
 
 fetchExternalHTML();

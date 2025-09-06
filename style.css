@@ -39,3 +39,31 @@ body {
 .drop-zone.drag-over {
   background-color: #fef3c7;
 }
+
+/* So it does not overflow to the right or bottom */
+#work-cited {
+  display: none;
+  overflow-x: hidden;
+
+  transition: height 0.3s ease;
+}
+
+#work-cited ul li {
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  white-space: normal;
+
+  border: 1px solid;
+  border-radius: 10px;
+  padding: 5px;
+  margin: 20px 10px;
+}
+
+/* Or else it shows white borders */
+#work-cited ul li:last-child {
+  margin-bottom: 0;
+}
+
+#work-cited ul li:hover {
+  background-color: #141b24;
+}
